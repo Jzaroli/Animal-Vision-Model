@@ -1,0 +1,8 @@
+.env 
+
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+.DS_Store
+
