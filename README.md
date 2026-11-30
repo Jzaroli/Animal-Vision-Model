@@ -4,7 +4,7 @@ Disclaimer: Gemini was used for code generation and debugging. This greatly acce
  
 ## Project Topic  
 
-The goal was to implement two Convolutational Neural Networks (CNN) for animal and plant detection/classification: YOLO11 for detection and a custom built CNN architecture using PyTorch for classification. 
+The goal was to implement two Convolutional Neural Networks (CNN) for animal and plant detection/classification: YOLO11 for detection and a custom built CNN architecture using PyTorch for classification. 
   
 Nine organisms were in scope for this project. The long term intent is to build a production-ready model that can detect close to 40 organisms with a relatively small export size for deployment on a custom mobile application. Here, both architectures were built, tested and iteratively improved to compare performance, training times, model sizes and more.
   
